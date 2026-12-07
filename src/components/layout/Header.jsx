@@ -51,7 +51,13 @@ export default function Header() {
     <header className={`header ${scrolled ? "scrolled" : ""}`}>
       <div className="nav wrap">
         <a className="brand" href="#top" onClick={() => setOpen(false)}>
-          <i />
+          <img
+            src="/logo-storavest.png"
+            alt=""
+            className="brandLogo"
+            width={32}
+            height={32}
+          />
           StoraVest
         </a>
         <nav className={open ? "open" : ""} aria-label="Navigasi utama">
@@ -68,7 +74,7 @@ export default function Header() {
           >
             {dark ? "☀" : "☾"}
           </button>
-          <a className="navCta" href="/login" onClick={() => setOpen(false)}>
+          <a className="navCta" href="https://storavest-1nx.pages.dev/login" onClick={() => setOpen(false)}>
             Mulai sekarang <span>↗</span>
           </a>
         </nav>

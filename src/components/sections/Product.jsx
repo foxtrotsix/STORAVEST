@@ -44,7 +44,13 @@ export default function Product() {
             <div className="ring r2" />
             <div className="ring r3" />
             <div className="core">
-              <i />
+              <img
+                src="/logo-storavest-color.png"
+                alt=""
+                className="coreLogo"
+                width={36}
+                height={36}
+              />
               <strong>StoraSense</strong>
               <span>All systems normal</span>
             </div>

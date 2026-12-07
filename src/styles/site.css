@@ -56,14 +56,37 @@ a {
   letter-spacing: -0.05em;
   text-decoration: none;
 }
-.brand i {
+
+.header .brand,
+footer .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header .brand .brandLogo,
+footer .brand .brandLogo {
+  width: 32px;
+  height: 32px;
+  max-width: none;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+}
+
+footer .brand .brandLogo {
+  width: 40px;
+  height: 40px;
+}
+
+/*.brand i {
   width: 20px;
   height: 20px;
   display: block;
   background: var(--acid);
   border-radius: 50% 0 50% 50%;
   transform: rotate(-20deg);
-}
+}*/
 nav {
   display: flex;
   align-items: center;
