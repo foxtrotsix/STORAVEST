@@ -11,9 +11,10 @@ export default function Hero() {
   };
   return (
     <section className="hero" id="top" data-scroll-story>
-      <video ref={video} autoPlay muted loop playsInline aria-hidden="true">
+      {/* <video ref={video} autoPlay muted loop playsInline aria-hidden="true">
         <source src="/hero.mp4" type="video/mp4" />
-      </video>
+      </video>*/}
+      <img src="/bg.jpeg" alt="" aria-hidden="true" className="heroBg" />
       <div className="heroShade" />
       <div className="heroGrid" aria-hidden="true" />
       <div className="wrap heroInner">
